@@ -1,0 +1,11 @@
+:root {
+  --primary: #495B54;
+}
+
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.text-primary {
+  color: var(--primary);
+}
